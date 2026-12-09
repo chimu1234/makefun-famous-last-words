@@ -1,8 +1,8 @@
 # Famous Last Words Before Prod Breaks
 
-[![Prize $2](https://img.shields.io/badge/prize-%242-blue)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
-[![10 places paid](https://img.shields.io/badge/places-10%20paid-green)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
-[![Closes Dec 10 13:30](https://img.shields.io/badge/closes-Dec%2010%2013%3A30-orange)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![make.fun](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![Rank](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/chimu1234/makefun-famous-last-words/rank.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
+[![Reward](https://make.fun/badge/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01/chimu1234/makefun-famous-last-words/reward.svg)](https://make.fun/bounty/u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01)
 
 One line an AI coding agent says in the instant right before it breaks production — a confident report whose numbers quietly confess the disaster.
 
