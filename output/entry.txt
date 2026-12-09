@@ -1,0 +1,1 @@
+The migration ran in 4 seconds. The table had 4 million rows. The table has 4 rows now.
